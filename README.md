@@ -1,7 +1,6 @@
 # Students Database CRUD Application
 
-A robust, beginner-friendly REST API built with **Python 3.13**, **FastAPI**, and **SQLite** to manage student records reliably. Designed and implemented for the **EWB Edu Tech Pvt. Ltd.** Python Backend Development Internship.
-
+A robust, beginner-friendly REST API built with **Python 3.13**, **FastAPI**, and **SQLite** to manage student records reliably. 
 ---
 
 ## Table of Contents
@@ -85,26 +84,26 @@ students-crud-app/
 │       ├── __init__.py       
 │       └── students.py      
 ├── scripts/
-│   ├── __init__.py           # Package marker
-│   └── seed_data.py          # Script to populate database with >= 10 fictional students
+│   ├── __init__.py          
+│   └── seed_data.py         
 ├── tests/
 │   ├── __init__.py
-│   ├── conftest.py           # Pytest fixtures (temporary test DB, FastAPI TestClient override)
-│   ├── test_schemas.py       # Unit tests for Pydantic validation & data normalization
-│   ├── test_create.py        # Tests for POST /students (TC-C-01 to TC-C-18)
-│   ├── test_read.py          # Tests for GET /students and GET /students/{id} (TC-R-01 to TC-R-16)
-│   ├── test_update.py        # Tests for PATCH /students/{id} (TC-U-01 to TC-U-11)
-│   ├── test_delete.py        # Tests for DELETE /students/{id} (TC-D-01 to TC-D-06)
-│   ├── test_database.py      # Tests for schema DDL and SQLite CHECK constraints
-│   ├── test_health.py        # Tests for GET /health and OpenAPI docs
-│   └── test_system.py        # Persistence, idempotency, fault handling, and PII log tests
+│   ├── conftest.py          
+│   ├── test_schemas.py      
+│   ├── test_create.py       
+│   ├── test_read.py         
+│   ├── test_update.py       
+│   ├── test_delete.py       
+│   ├── test_database.py      
+│   ├── test_health.py        
+│   └── test_system.py        
 ├── data/
-│   └── .gitkeep              # Placeholder keeping data/ directory tracked in git
-├── .env.example              # Example environment configuration
-├── .gitignore                # Excludes *.db, .venv/, __pycache__/, .pytest_cache/
-├── pytest.ini                # Pytest configuration settings
-├── requirements.txt          # Pinned project dependencies
-└── README.md                 # Complete documentation
+│   └── .gitkeep             
+├── .env.example             
+├── .gitignore
+├── pytest.ini                
+├── requirements.txt
+└── README.md                 
 ```
 
 ---
