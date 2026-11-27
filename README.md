@@ -75,15 +75,15 @@ SQLite Database File (data/students.db)
 ```text
 students-crud-app/
 ├── app/
-│   ├── __init__.py           # Package marker
-│   ├── main.py               # FastAPI app initialization, routes registration, error handlers
-│   ├── config.py             # Settings (DATABASE_PATH, etc.) with safe environment fallbacks
-│   ├── database.py           # DB connection helper, SQLite startup schema & table setup
-│   ├── schemas.py            # Pydantic v2 models (Create, Update, Response, PaginatedList)
-│   ├── repository.py         # Data access layer (parameterized raw SQL only, no HTTP knowledge)
+│   ├── __init__.py          
+│   ├── main.py              
+│   ├── config.py             
+│   ├── database.py           
+│   ├── schemas.py            
+│   ├── repository.py         
 │   └── routers/
-│       ├── __init__.py       # Package marker
-│       └── students.py       # REST API endpoints (/students, /health)
+│       ├── __init__.py       
+│       └── students.py      
 ├── scripts/
 │   ├── __init__.py           # Package marker
 │   └── seed_data.py          # Script to populate database with >= 10 fictional students
